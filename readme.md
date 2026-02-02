@@ -95,10 +95,21 @@ restaurant_system/
 ### Step 4: Set Permissions
 Ensure proper file permissions on your server:
 ```bash
-chmod 755 public/
-chmod 644 public/*.php
-chmod 644 assets/css/*.css
-chmod 644 assets/js/*.js
+chmod 755 restaurant_system/
+chmod 755 restaurant_system/config/
+chmod 755 restaurant_system/includes/
+chmod 755 restaurant_system/public/
+chmod 755 restaurant_system/assets/
+chmod 755 restaurant_system/assets/css/
+chmod 755 restaurant_system/assets/js/
+
+chmod 644 restaurant_system/config/db.php
+chmod 644 restaurant_system/includes/*.php
+chmod 644 restaurant_system/public/*.php
+chmod 644 restaurant_system/assets/css/style.css
+chmod 644 restaurant_system/assets/js/main.js
+chmod 644 restaurant_system/readme.md
+chmod 644 restaurant_system/database.sql
 ```
 
 ### Step 5: Test the Application
