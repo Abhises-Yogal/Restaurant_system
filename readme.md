@@ -89,7 +89,7 @@ restaurant_system/
    define('DB_HOST', 'localhost');
    define('DB_USER', 'your_username');      // Your database username
    define('DB_PASS', 'your_password');      // Your database password
-   define('DB_NAME', 'restaurant_db');
+   define('DB_NAME', 'restaurant_db');      // Your database name
    ```
 
 ### Step 4: Set Permissions
